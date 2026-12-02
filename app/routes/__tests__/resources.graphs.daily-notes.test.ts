@@ -27,7 +27,7 @@ describe("resources.graphs.daily-notes loader", () => {
 
   beforeAll(() => {
     process.env.NODE_ENV = "production";
-    server.listen({ onUnhandledRequest: "error" });
+    server.listen({ onUnhandledFrame: "error" });
   });
 
   beforeEach(() => {
