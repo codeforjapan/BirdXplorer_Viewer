@@ -54,7 +54,7 @@ export default function Index({ loaderData }: Route.ComponentProps) {
           />
           <AutoResizeIframe
             sandbox="allow-scripts allow-popups allow-forms allow-same-origin"
-            src="/kouchou-ai/2026/10/a6cacb14-ac15-4740-b0c8-49adb08e4d8d/index.html"
+            src="/kouchou-ai/2026/11/7ebfe56e-5c11-488a-8648-0054d7c579a8/index.html"
             title="広聴AI"
           />
         </Stack>
