@@ -1,0 +1,4 @@
+:HL["/kouchou-ai/2026/11/_next/static/chunks/17e0d1fb4b7331df.css","style"]
+:HL["/kouchou-ai/2026/11/_next/static/chunks/e0c387d9ec032745.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&display=swap","style"]
+0:{"buildId":"xcUzwA3Y690iYeEopO29j","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"7ebfe56e-5c11-488a-8648-0054d7c579a8","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
