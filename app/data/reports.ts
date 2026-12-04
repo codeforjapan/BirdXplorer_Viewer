@@ -25,6 +25,16 @@ const buildReportHref = (year: number, month: number): string => {
 
 export const REPORT_ITEMS: ReportItem[] = [
   {
+    id: "11",
+    title: "2026年 11月レポート",
+    description:
+      "各クラスタは、倫理、透明性、情報の信頼性、社会的課題など多様なテーマを扱っています。ゲームやエンターテインメントの倫理、政治の透明性、誤情報の危険性、著作権問題、健康情報の評価などが含まれ、社会全体の信頼性向上や理解促進が求められています。また、AI生成コンテンツやデジタル広告の透明性、サイバーセキュリティの重要性も強調され、現代社会が直面する複雑な課題に対する意識が高まっています。",
+    href: buildReportHref(2026, 11),
+    date: new Date("2026-11-01"),
+    kouchouAiPath: `/kouchou-ai/2026/11/7ebfe56e-5c11-488a-8648-0054d7c579a8/index.html`,
+  },
+
+  {
     id: "10",
     title: "2026年 10月レポート",
     description:

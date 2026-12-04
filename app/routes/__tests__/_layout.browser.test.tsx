@@ -1,3 +1,4 @@
+import type { UIMatch } from "react-router";
 import { describe, expect, it, vi } from "vitest";
 
 import { InfoIcon } from "~/components/icons";
@@ -31,10 +32,9 @@ describe("Layout", () => {
         id: "test",
         pathname: "/test",
         params: {},
-        data: undefined,
         loaderData: undefined,
         handle: mockHandle,
-      },
+      } as UIMatch,
     ]);
 
     const screen = await render(<Layout />);
@@ -53,10 +53,9 @@ describe("Layout", () => {
         id: "test",
         pathname: "/test",
         params: {},
-        data: undefined,
         loaderData: undefined,
         handle: undefined,
-      },
+      } as UIMatch,
     ]);
 
     const { container } = await render(<Layout />);

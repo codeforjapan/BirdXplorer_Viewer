@@ -40,7 +40,7 @@ export async function action({ request }: { request: Request }) {
 
   const result = streamText({
     model,
-    system: effectiveSystem,
+    instructions: effectiveSystem,
     messages: await convertToModelMessages(
       messages as Parameters<typeof convertToModelMessages>[0],
     ),
