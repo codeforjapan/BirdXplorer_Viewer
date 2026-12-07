@@ -65,7 +65,7 @@
     "zustand": "5.0.14"
   },
   "devDependencies": {
-    "@eslint/js": "9.39.4",
+    "@eslint/js": "9.39.5",
     "@faker-js/faker": "10.6.0",
     "@iconify/json": "2.2.556",
     "@prettier/plugin-oxc": "0.2.3",
