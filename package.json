@@ -45,7 +45,7 @@
     "ai": "^7.0.97",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "dayjs": "1.11.21",
+    "dayjs": "1.11.23",
     "echarts": "6.1.0",
     "echarts-for-react": "3.0.6",
     "isbot": "5.2.3",
