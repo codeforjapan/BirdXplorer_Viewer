@@ -67,7 +67,7 @@
   "devDependencies": {
     "@eslint/js": "9.39.4",
     "@faker-js/faker": "10.6.0",
-    "@iconify/json": "2.2.556",
+    "@iconify/json": "2.2.570",
     "@prettier/plugin-oxc": "0.2.3",
     "@react-router/dev": "7.17.0",
     "@react-router/fs-routes": "7.17.0",
@@ -101,7 +101,7 @@
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
     "typescript-eslint": "8.74.0",
-    "unplugin-icons": "24.0.0",
+    "unplugin-icons": "24.0.1",
     "vite": "8.3.7",
     "vite-tsconfig-paths": "6.1.1",
     "vitest": "5.1.2",
