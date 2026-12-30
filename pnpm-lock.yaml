@@ -27,14 +27,14 @@ importers:
         specifier: 0.14.8
         version: 0.14.8(@assistant-ui/react@0.15.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1)))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@conform-to/dom':
-        specifier: 1.21.3
-        version: 1.21.3
+        specifier: 1.21.5
+        version: 1.21.5
       '@conform-to/react':
-        specifier: 1.21.3
-        version: 1.21.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.21.5
+        version: 1.21.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@conform-to/zod':
-        specifier: 1.21.3
-        version: 1.21.3(zod@3.25.76)
+        specifier: 1.21.5
+        version: 1.21.5(zod@3.25.76)
       '@mantine/core':
         specifier: 8.3.18
         version: 8.3.18(@mantine/hooks@8.3.18(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -598,17 +598,17 @@ packages:
     peerDependencies:
       commander: ~15.1.0
 
-  '@conform-to/dom@1.21.3':
-    resolution: {integrity: sha512-gaFYBWPCLwIJASd+VQWtcLfJnhn3Fo0/U8NS0LAMvUHuWU6UZ354MqYNUgvkaMtEfPfqSai6p4txdDp9JelDww==}
+  '@conform-to/dom@1.21.5':
+    resolution: {integrity: sha512-HMQ4Jt0sg7K4puW/JFCDBqahHz3+INAbmyGSMs0BrPDFpzHAfwl6AhbqZztrZjefTopDlTFnXvMFgIHrmfwJyg==}
 
-  '@conform-to/react@1.21.3':
-    resolution: {integrity: sha512-HvpdcfIGAzvRzff2dBdJT2utn6jzLKHYzTQ+0jQAdQ2emQkzNw4U1g/50xkaRX/cFuCrh1MokL/8TX7JW7AtAQ==}
+  '@conform-to/react@1.21.5':
+    resolution: {integrity: sha512-gRsqCNswfUgFhU28TpV+LSTKbYmWiqCS2u7G+WulZdD4elcaDEyFQxTMk3edsKlHzth0Gf0KEItrNQ1+ac231w==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
 
-  '@conform-to/zod@1.21.3':
-    resolution: {integrity: sha512-IbFw4iMywJ7fWfZ1MIDEMlUfFa9ZkZhG8hL2K6zcx1eM6SPhwWAmmsFi478POShOLDj72A0qQ9nLCz+2qAEF5A==}
+  '@conform-to/zod@1.21.5':
+    resolution: {integrity: sha512-dR2xlyepUTaYOZY+g67gYajCHxz4108F5chkO/yKVKs8Iheu7vRzlJGB9qeh4ww9jEQ2qMBqPWEWpJkedX1/RA==}
     peerDependencies:
       zod: ^3.21.0 || ^4.0.0
 
@@ -6546,17 +6546,17 @@ snapshots:
     dependencies:
       commander: 15.1.0
 
-  '@conform-to/dom@1.21.3': {}
+  '@conform-to/dom@1.21.5': {}
 
-  '@conform-to/react@1.21.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@conform-to/react@1.21.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@conform-to/dom': 1.21.3
+      '@conform-to/dom': 1.21.5
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@conform-to/zod@1.21.3(zod@3.25.76)':
+  '@conform-to/zod@1.21.5(zod@3.25.76)':
     dependencies:
-      '@conform-to/dom': 1.21.3
+      '@conform-to/dom': 1.21.5
       zod: 3.25.76
 
   '@csstools/color-helpers@5.1.0':
