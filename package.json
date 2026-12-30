@@ -22,7 +22,7 @@
     "check": "pnpm typecheck && pnpm build && pnpm lint && pnpm format:ci && pnpm test"
   },
   "dependencies": {
-    "@ai-sdk/mcp": "^2.0.48",
+    "@ai-sdk/mcp": "^2.0.121",
     "@ai-sdk/react": "^4.0.100",
     "@assistant-ui/react": "0.15.1",
     "@assistant-ui/react-ai-sdk": "1.4.2",
